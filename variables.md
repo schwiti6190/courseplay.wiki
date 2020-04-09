@@ -1,8 +1,27 @@
 CP variables(cp.):
 
 ```lua
-bool
+boolean:
+   -isTurning
+   -stopWhenUnloading
+   -driverPriorityUseFillLevel
+   -isCombine
+   -
+   -
+   -
+   -
+   -
+   -
+   -
+   -
 
+int:
+   -
+   -
+   -
+   -
+   -
+   -
 
 
 ```
